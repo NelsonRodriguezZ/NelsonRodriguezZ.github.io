@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.nhrzstudios.hjnasistencia",
+        "sha256_cert_fingerprints": ["7E:5D:8D:6E:C0:DD:E9:D1:69:40:18:A6:8A:B4:02:A3:0A:54:77:A2:D1:AE:F6:6A:DD:ED:BD:CC:3C:0C:50:B7"]
+      }
+    }]
